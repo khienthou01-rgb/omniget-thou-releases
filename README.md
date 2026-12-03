@@ -1,25 +1,24 @@
-# OmniGet Thou v5.0 — Official Releases (by Khien Thou)
+# ⚡ OmniGet Thou — Official Full Offline Windows Releases
 
-**OmniGet Thou** is a 100% free, high-speed Windows download accelerator (up to **32x Turbo connections**) with YouTube 4K & TikTok watermark-free video grabbing, built-in **AdBlock Pro**, **Auto-Extract (ZIP/RAR/7z)**, **Proxy & Site Logins**, **Wi-Fi QR Mobile Transfer**, and **Khmer / English** interface — built by **Khien Thou**.
+[![Website](https://img.shields.io/badge/Official_Website-omniget--thou.vercel.app-1FB393?style=for-the-badge)](https://omniget-thou.vercel.app/)
+[![Latest Release](https://img.shields.io/badge/Latest_Version-v5.1.0_Hyper--Turbo-0F5DB1?style=for-the-badge)](https://github.com/khienthou01-rgb/omniget-thou-releases/releases/download/v5.1.0/OmniGet-Thou-v5.1-Setup.exe)
+[![License](https://img.shields.io/badge/100%25_Free-Windows_10%2F11_64--bit-16a34a?style=for-the-badge)](https://omniget-thou.vercel.app/download.html)
 
-## Official Website & Pages
+**OmniGet Thou** (by **Khien Thou**) is a 100% free, high-speed **64-Thread Hyper-Turbo + Built-in aria2c 16x C++** Windows download manager with **YouTube 4K**, **TikTok No-Watermark**, **Facebook HD**, **HLS/M3U8**, **AdBlock Pro + SponsorBlock**, **Auto-Extract (7-Zip)**, **HTTP/SOCKS5 Proxy**, **Wi-Fi QR Transfer**, and full **Khmer / English UI**.
 
-- 🌐 **Official Website:** [https://omniget-thou.vercel.app/](https://omniget-thou.vercel.app/)
-- ⬇ **Download Page (Full Offline .exe):** [https://omniget-thou.vercel.app/download.html](https://omniget-thou.vercel.app/download.html)
-- ⚡ **All Features (32x Turbo, 4K Video, AdBlock Pro):** [https://omniget-thou.vercel.app/features.html](https://omniget-thou.vercel.app/features.html)
-- ▶ **Official Video Presentation:** [https://omniget-thou.vercel.app/video.html](https://omniget-thou.vercel.app/video.html)
-- 🧩 **Chrome / Edge Extension Guide & FAQ:** [https://omniget-thou.vercel.app/support.html](https://omniget-thou.vercel.app/support.html)
-- 📰 **Changelog & Version History:** [https://omniget-thou.vercel.app/news.html](https://omniget-thou.vercel.app/news.html)
-- ✉ **Contact Khien Thou:** [https://omniget-thou.vercel.app/contact.html](https://omniget-thou.vercel.app/contact.html)
+## ⬇ Direct Download (Latest Full Offline Installer)
 
-## Latest Release — v5.0.0 (Full Offline Windows Setup)
+| Version | File | Size | SHA-256 |
+|---|---|---|---|
+| **v5.1.0 (Hyper-Turbo 64x)** | [OmniGet-Thou-v5.1-Setup.exe](https://github.com/khienthou01-rgb/omniget-thou-releases/releases/download/v5.1.0/OmniGet-Thou-v5.1-Setup.exe) | **142.46 MB** | `F90946CB6E7AB6A5F609A9D4B185D31138712F0493B3BC3F5F2BE8786D9DECE8` |
 
-| Item | Details |
-|---|---|
-| **Installer** | [OmniGet-Thou-v5.0-Setup.exe](https://github.com/khienthou01-rgb/omniget-thou-releases/releases/download/v5.0.0/OmniGet-Thou-v5.0-Setup.exe) |
-| **Size** | 140.21 MB (Bundles Node.js, yt-dlp, FFmpeg, 7-Zip & Chrome Extension offline) |
-| **OS Support** | Windows 10 / 11 (64-bit) |
-| **License** | 100% Free Forever |
-| **SHA-256** | `52916BB4266404EEBEE0A55F3BF2B7D8DD9ACABEEAFE7300A17E809F33C65A90` |
+### ✨ Included Offline (Zero External Installs Needed)
+- `OmniGet Thou.exe` — Native Windows System Tray & Dashboard
+- `Node.js` — Embedded runtime (`UV_THREADPOOL_SIZE=16`)
+- `aria2c.exe v1.37.0` — Native C++ 16-connection accelerator for `yt-dlp`
+- `yt-dlp.exe` + `ffmpeg.exe` — 4K/8K video & 320kbps MP3 engine
+- `7z.exe` + `7z.dll` — Automatic `.zip / .rar / .7z` extractor
+- `Chrome Extension` — Chrome / Edge / Brave integration + AdBlock Pro
 
-> *Note: This public repository hosts official compiled Windows installer releases only. Source code is maintained privately by Khien Thou.*
+🌐 **Official Website & Guides**: https://omniget-thou.vercel.app/  
+📧 **Support**: khienthou01@gmail.com
